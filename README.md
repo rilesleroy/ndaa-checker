@@ -34,6 +34,32 @@ Tests use `data/test.sqlite`, not the database the dev server reads.
 
 `examples/sample-bom.csv` is a messy sample you can upload.
 
+## Screenshots
+
+Lookup page before a part is entered.
+
+![Lookup page](docs/screenshots/home.png)
+
+Single-part lookup for a Holybro Kakute H7 flight controller, country of origin CN, with a status for each rule.
+
+![Single-part lookup result](docs/screenshots/lookup-result.png)
+
+Column mapping after a CSV upload. The file is not saved.
+
+![Bill of materials column mapping](docs/screenshots/bom-columns.png)
+
+Category mapping before the bill of materials is screened.
+
+![Bill of materials category mapping](docs/screenshots/bom-categories.png)
+
+Bill of materials results, with counts and filters.
+
+![Bill of materials results](docs/screenshots/bom-results.png)
+
+First page of the generated PDF. It is labeled as a screening result, not a certification.
+
+![PDF screening sheet, page 1](docs/screenshots/pdf-screening-sheet.png)
+
 ## Status words
 
 | Status | Meaning |
