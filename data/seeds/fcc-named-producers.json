@@ -1,0 +1,56 @@
+{
+  "source": "DA 26-761 Appendix A, Covered List entries that name a producer. The UAS foreign-production category is screened separately and is not a company ban.",
+  "source_url": "https://www.fcc.gov/supplychain/coveredlist",
+  "as_of": "2026-07-21",
+  "items": [
+    {
+      "manufacturer": "Huawei Technologies Company",
+      "equipment": "telecommunications",
+      "purpose_limited": false,
+      "included": "2021-03-12",
+      "entry": "Telecommunications equipment produced or provided by Huawei Technologies Company."
+    },
+    {
+      "manufacturer": "ZTE Corporation",
+      "equipment": "telecommunications",
+      "purpose_limited": false,
+      "included": "2021-03-12",
+      "entry": "Telecommunications equipment produced or provided by ZTE Corporation."
+    },
+    {
+      "manufacturer": "Hytera Communications Corporation",
+      "equipment": "video_surveillance",
+      "purpose_limited": true,
+      "included": "2021-03-12",
+      "entry": "Video surveillance and telecommunications equipment produced or provided by Hytera, to the extent it is used for public safety, government facilities, critical infrastructure, and other national security purposes."
+    },
+    {
+      "manufacturer": "Hangzhou Hikvision Digital Technology Company",
+      "equipment": "video_surveillance",
+      "purpose_limited": true,
+      "included": "2021-03-12",
+      "entry": "Video surveillance and telecommunications equipment produced or provided by Hangzhou Hikvision, to the extent it is used for public safety, government facilities, critical infrastructure, and other national security purposes."
+    },
+    {
+      "manufacturer": "Dahua Technology Company",
+      "equipment": "video_surveillance",
+      "purpose_limited": true,
+      "included": "2021-03-12",
+      "entry": "Video surveillance and telecommunications equipment produced or provided by Dahua, to the extent it is used for public safety, government facilities, critical infrastructure, and other national security purposes."
+    },
+    {
+      "manufacturer": "AO Kaspersky Lab",
+      "equipment": "cybersecurity",
+      "purpose_limited": true,
+      "included": "2022-03-25",
+      "entry": "Information security products, solutions, and services supplied by AO Kaspersky Lab. This is not applied as an automatic result for aircraft operating software."
+    },
+    {
+      "manufacturer": "Kaspersky Lab, Inc.",
+      "equipment": "cybersecurity",
+      "purpose_limited": true,
+      "included": "2024-07-23",
+      "entry": "Cybersecurity and anti-virus software produced or provided by Kaspersky Lab, Inc. This is not applied as an automatic result for aircraft operating software."
+    }
+  ]
+}

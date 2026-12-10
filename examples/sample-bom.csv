@@ -1,0 +1,21 @@
+Mfr,Item,P/N,Type,COO,Vendor
+DJI,Mavic 3,,Complete drone,CN,Example supply
+DJI,O3 Air Unit,,Data link,CN,Example supply
+Autel Robotics,EVO II,,Complete drone,CN,Example supply
+Holybro,Kakute H7,,Flight controller,CN,Example supply
+Holybro,Kakute H7,,Flight controller,,Example supply
+ModalAI,VOXL 2,,Flight controller,US,Example supply
+Skydio,X10,,Complete drone,US,Example supply
+Parrot,Anafi,,Complete drone,FR,Example supply
+Radiomaster,TX16S,,Radio,CN,Example supply
+Foxeer,T-Rex,,Camera,CN,Example supply
+Gemfan,1045 propeller,,Propeller,CN,Example supply
+T-Motor,MN5008,,Motor,CN,Example supply
+Hobbywing,XRotor,,ESC,CN,Example supply
+"SiFly Aviation, Inc.",Q12,,Complete drone,,Example supply
+"Air6 System GmbH",AIR8 Compact,,Complete drone,DE,Example supply
+"Huawei Technologies Co., Ltd.",LTE module,,Communications,CN,Example supply
+PX4,Autopilot firmware,,Operating software,,Example supply
+"No Such Aero LLC",ZZZ-999,,Flight controller,,Example supply
+Samsung,microSD,,Data storage,KR,Example supply
+Freefly Systems,Pilot,,Ground control station,US,Example supply
